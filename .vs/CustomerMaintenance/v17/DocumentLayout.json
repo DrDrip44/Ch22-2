@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF29749-B421-4229-AA87-189D04EACC10}|CustomerMaintenance\\CustomerMaintenance.csproj|c:\\users\\dtharp1s\\downloads\\c#\\bookapps-20250819t190704z-1-001\\exstarts-20250819t190711z-1-001\\exstarts\\ch22\\customermaintenancepaging\\customermaintenance\\frmcustomermaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF29749-B421-4229-AA87-189D04EACC10}|CustomerMaintenance\\CustomerMaintenance.csproj|solutionrelative:customermaintenance\\frmcustomermaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF29749-B421-4229-AA87-189D04EACC10}|CustomerMaintenance\\CustomerMaintenance.csproj|c:\\users\\dtharp1s\\downloads\\c#\\bookapps-20250819t190704z-1-001\\exstarts-20250819t190711z-1-001\\exstarts\\ch22\\customermaintenancepaging\\customermaintenance\\models\\datalayer\\dataaccessclasses\\mmabooksdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF29749-B421-4229-AA87-189D04EACC10}|CustomerMaintenance\\CustomerMaintenance.csproj|solutionrelative:customermaintenance\\models\\datalayer\\dataaccessclasses\\mmabooksdataaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF29749-B421-4229-AA87-189D04EACC10}|CustomerMaintenance\\CustomerMaintenance.csproj|C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\customermaintenance\\frmcustomermaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8EF29749-B421-4229-AA87-189D04EACC10}|CustomerMaintenance\\CustomerMaintenance.csproj|solutionrelative:customermaintenance\\frmcustomermaintenance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EF29749-B421-4229-AA87-189D04EACC10}|CustomerMaintenance\\CustomerMaintenance.csproj|c:\\users\\dtharp1s\\downloads\\c#\\bookapps-20250819t190704z-1-001\\exstarts-20250819t190711z-1-001\\exstarts\\ch22\\customermaintenancepaging\\customermaintenance\\frmcustomermaintenance.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EF29749-B421-4229-AA87-189D04EACC10}|CustomerMaintenance\\CustomerMaintenance.csproj|solutionrelative:customermaintenance\\frmcustomermaintenance.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmCustomerMaintenance.cs",
+              "DocumentMoniker": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\CustomerMaintenance\\frmCustomerMaintenance.cs",
+              "RelativeDocumentMoniker": "CustomerMaintenance\\frmCustomerMaintenance.cs",
+              "ToolTip": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\CustomerMaintenance\\frmCustomerMaintenance.cs",
+              "RelativeToolTip": "CustomerMaintenance\\frmCustomerMaintenance.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAQwOMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T20:04:06.953Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmCustomerMaintenance.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\CustomerMaintenance\\frmCustomerMaintenance.cs",
+              "RelativeDocumentMoniker": "CustomerMaintenance\\frmCustomerMaintenance.cs",
+              "ToolTip": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\CustomerMaintenance\\frmCustomerMaintenance.cs [Design]",
+              "RelativeToolTip": "CustomerMaintenance\\frmCustomerMaintenance.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T19:59:08.354Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MMABooksDataAccess.cs",
+              "DocumentMoniker": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\CustomerMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "RelativeDocumentMoniker": "CustomerMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "ToolTip": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\CustomerMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "RelativeToolTip": "CustomerMaintenance\\Models\\DataLayer\\DataAccessClasses\\MMABooksDataAccess.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAtwC8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T18:40:20.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmCustomerMaintenance.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\CustomerMaintenance\\frmCustomerMaintenance.Designer.cs",
+              "RelativeDocumentMoniker": "CustomerMaintenance\\frmCustomerMaintenance.Designer.cs",
+              "ToolTip": "C:\\Users\\dtharp1s\\Downloads\\C#\\BookApps-20250819T190704Z-1-001\\ExStarts-20250819T190711Z-1-001\\ExStarts\\ch22\\CustomerMaintenancePaging\\CustomerMaintenance\\frmCustomerMaintenance.Designer.cs",
+              "RelativeToolTip": "CustomerMaintenance\\frmCustomerMaintenance.Designer.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAADwvyUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T20:03:41.314Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
